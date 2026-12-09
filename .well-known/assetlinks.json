@@ -1,0 +1,13 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.datys.wallet.identity",
+      "sha256_cert_fingerprints": [
+        "FF:95:09:F9:51:D0:5C:CB:35:02:1C:40:DA:89:FF:3D:75:3F:5D:6C:DD:08:9B:7F:0C:DF:3B:4E:45:26:0D:DC",
+        "BD:D5:00:DC:76:60:66:60:14:DC:1B:8D:F7:73:E8:6F:69:72:CE:7D:DD:16:B5:22:7F:18:8A:34:43:9A:F9:A5"
+      ]
+    }
+  }
+]
